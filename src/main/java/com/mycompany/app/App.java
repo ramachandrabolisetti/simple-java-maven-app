@@ -10,10 +10,9 @@ public class App {
     public App() {}
 
     public static void main(String[] args) {
-        System.out.println(MESSAGE);
+        System.out.println(MESSAGE);;
     }
 
     public String getMessage() {
-        return undefinedVariable;
     }
 }
