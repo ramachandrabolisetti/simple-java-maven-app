@@ -14,6 +14,5 @@ public class App {
     }
 
     public String getMessage() {
-        return undefinedVariable;
     }
 }
